@@ -1,2 +1,2 @@
 # hello-world
-My first project, print Hello World
+我的第一个仓库，打印hello world
